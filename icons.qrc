@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file>indicator.png</file>
+    </qresource>
+</RCC>
